@@ -28,5 +28,25 @@ This tutorial was used for playing a sound upon collision: https://www.youtube.c
 
 A short video for progress at this stage in project can be found here: https://github.com/kodama96/LeapMotionDrums/blob/master/video/drum1.mp4
 
+Next, I created a few more game objects and added sound on collision to map out the full drum-kit.
+
+![drum2](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(4).png)
+
+I then followed a tutorial to create a drum-kit using Blender, an open source program for creating 3D models. I exported the drum kit models and replaced my previous models with the ones created in Blender
+
+![drum3](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(8).png)
+
+Blender: https://www.blender.org/
+
+
+Tutorial for using Blender: https://www.youtube.com/watch?v=2COC-qdjnBE&list=TLPQMjMwMzIwMjDv5M1OXsObcA&index=2
+
+At this stage, I have a working drum-kit but no other functionality.
+
+A few things I want to implement next are
+* Recording functionality to record beats made
+* Replace hand models with drum sticks
+* Change background
+* Implement some sort of menu system
 
 
