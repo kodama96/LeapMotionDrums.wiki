@@ -53,4 +53,6 @@ A few things I want to implement next are
 I added some materials to the drums in unity to make them look a bit better and created prefabs of each drum/cymbal
 ![drum4](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(9).png)
 
+A video for progress at this stage can be found here: https://github.com/kodama96/LeapMotionDrums/blob/master/video/drum2.mp4
+
 
