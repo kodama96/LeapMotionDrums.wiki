@@ -69,4 +69,14 @@ I added some code in my drum script to randomise the pitch of the drums between 
 
 I'm now pretty happy with the layout of the drums and I'm going to move onto a menu and some other functionality
 
+## Menu
+
+![menu1](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(11).png)
+
+I created a new scene and added some object to act as buttons on a menu. This is working but as I only have 1 other scene so far, the other two buttons are not functional yet. There's still a good bit of work to do to make it look better.
+
+I used the SceneManagement API to load in the next scene when the button is pressed. 
+
+` SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);`
+
 
