@@ -79,4 +79,14 @@ I used the SceneManagement API to load in the next scene when the button is pres
 
 ` SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);`
 
+![menu2](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(13).png)
+
+Added in a background image to menu, some header text and changed material on buttons.
+
+
+[Free asset materials used for buttons](https://assetstore.unity.com/packages/2d/textures-materials/prototype-materials-pack-65136)
+
+
+[Background image of Abbey Road Studio](https://www.google.com/search?q=abbey+road+studio&tbm=isch&ved=2ahUKEwi8srG4h8_oAhXSRcAKHRdoBlMQ2-cCegQIABAA&oq=abbey+road+studio&gs_lcp=CgNpbWcQAzIECAAQQzIECAAQQzIECAAQQzICCAAyAggAMgIIADIECAAQQzICCAAyAggAMgIIADoFCAAQgwE6BwgAEIMBEENQra0CWM_AAmDBxQJoAHAAeACAAXuIAboIkgEEMTUuMpgBAKABAaoBC2d3cy13aXotaW1n&sclient=img&ei=6KOIXryeJtKLgQaX0JmYBQ&bih=800&biw=1687#imgrc=b_whk6SfqLRDRM)
+
 
