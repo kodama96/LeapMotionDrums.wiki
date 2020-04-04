@@ -59,7 +59,7 @@ A video for progress at this stage can be found here: https://github.com/kodama9
 
 ![drum10](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(10).png)
 
-I rearranged the drum-kit to make it easier to iteract with using the Leap Motion Controller.
+I rearranged the drum-kit to make it easier to interact with while using the Leap Motion Controller.
 
 I also went back into blender and created some custom mesh collider shapes for each drum/cymbal as the ones supplied by Unity3D didn't really work for what I want them for.
 
