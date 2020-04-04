@@ -89,4 +89,12 @@ Added in a background image to menu, some header text and changed material on bu
 
 [Background image of Abbey Road Studio](https://www.google.com/search?q=abbey+road+studio&tbm=isch&ved=2ahUKEwi8srG4h8_oAhXSRcAKHRdoBlMQ2-cCegQIABAA&oq=abbey+road+studio&gs_lcp=CgNpbWcQAzIECAAQQzIECAAQQzIECAAQQzICCAAyAggAMgIIADIECAAQQzICCAAyAggAMgIIADoFCAAQgwE6BwgAEIMBEENQra0CWM_AAmDBxQJoAHAAeACAAXuIAboIkgEEMTUuMpgBAKABAaoBC2d3cy13aXotaW1n&sclient=img&ei=6KOIXryeJtKLgQaX0JmYBQ&bih=800&biw=1687#imgrc=b_whk6SfqLRDRM)
 
+## Background of drums scene
+
+![drums_6](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(14).png)
+
+Changed the texture of the plane and added another plane as a background for the drums scene. May change it again later to a proper 3D scene but this will do for now
+
+[A video for progress of this change can be found here](https://github.com/kodama96/LeapMotionDrums/blob/master/video/drumvideo3.mp4)
+
 
