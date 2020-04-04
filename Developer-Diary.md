@@ -55,4 +55,18 @@ I added some materials to the drums in unity to make them look a bit better and 
 
 A video for progress at this stage can be found here: https://github.com/kodama96/LeapMotionDrums/blob/master/video/drum2.mp4
 
+## Updating Drum kit and making mesh collider
+
+![drum10](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(10).png)
+
+I rearranged the drum-kit to make it easier to iteract with using the Leap Motion Controller.
+
+I also went back into blender and created some custom mesh collider shapes for each drum/cymbal as the ones supplied by Unity3D didn't really work for what I want them for.
+
+I added some code in my drum script to randomise the pitch of the drums between two variables to make them sound a bit better and less monotonous when their played.
+
+`source.pitch = Random.Range(0.8f, 1.2f);`
+
+I'm now pretty happy with the layout of the drums and I'm going to move onto a menu and some other functionality
+
 
