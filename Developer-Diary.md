@@ -26,7 +26,7 @@ I created three objects in the game and assigned a sound to play upon collision.
 
 This tutorial was used for playing a sound upon collision: https://www.youtube.com/watch?v=yE0JdtVTnVk
 
-A short video for progress at this stage in project can be found here: https://github.com/kodama96/LeapMotionDrums/blob/master/video/drum1.mp4
+A short video for progress at this stage in the project can be found here: https://github.com/kodama96/LeapMotionDrums/blob/master/video/drum1.mp4
 
 Next, I created a few more game objects and added sound on collision to map out the full drum-kit.
 
@@ -79,15 +79,10 @@ I used the SceneManagement API to load in the next scene when the button is pres
 
 ` SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);`
 
-![menu2](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(13).png)
+![menu2](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/menu.png)
 
 Added in a background image to menu, some header text and changed material on buttons.
 
-
-[Free asset materials used for buttons](https://assetstore.unity.com/packages/2d/textures-materials/prototype-materials-pack-65136)
-
-
-[Background image of Abbey Road Studio](https://www.google.com/search?q=abbey+road+studio&tbm=isch&ved=2ahUKEwi8srG4h8_oAhXSRcAKHRdoBlMQ2-cCegQIABAA&oq=abbey+road+studio&gs_lcp=CgNpbWcQAzIECAAQQzIECAAQQzIECAAQQzICCAAyAggAMgIIADIECAAQQzICCAAyAggAMgIIADoFCAAQgwE6BwgAEIMBEENQra0CWM_AAmDBxQJoAHAAeACAAXuIAboIkgEEMTUuMpgBAKABAaoBC2d3cy13aXotaW1n&sclient=img&ei=6KOIXryeJtKLgQaX0JmYBQ&bih=800&biw=1687#imgrc=b_whk6SfqLRDRM)
 
 ## Background of drums scene
 
@@ -95,29 +90,53 @@ Added in a background image to menu, some header text and changed material on bu
 
 Changed the texture of the plane and added another plane as a background for the drums scene. May change it again later to a proper 3D scene but this will do for now
 
+[Free asset materials used for background](https://assetstore.unity.com/packages/2d/textures-materials/prototype-materials-pack-65136)
+
 [A video for progress of this change can be found here](https://github.com/kodama96/LeapMotionDrums/blob/master/video/drumvideo3.mp4)
 
 ## Drum Hero Scene
 This scene contains the main game format which is inspired by Guitar Hero and Rockband. There are colour-coded blocks which correspond to the colour on the drum skin which are spawned by a string that tells the player which drum to hit and when.
 
-An example of drum transcript written in this string form is:
-
-This is a simple 4/4 drum rhythm:
+An example of a drum transcript written in this string form is a simple 4/4 rhythm like this:
 
 ![4/4beat](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/4_4beat.png)
 
-R = Right hand; L = Left hand, 0 = No cube is spawned
+1 = cube spawns, 0 = No cube is spawned
 
 
-> Hi-hat: RRRRRRRRRRRRRRRR
+> Hi-hat: 1111111111111111
 
-> Snare : 00L000L000L000L0
+> Snare : 0010001000100010
 
-> Bass  : L0L0L0L0L0L0L0L0
+> Bass  : 1010101010101010
 
-This will have to be simplified as only two drums can be hit at a time
+This will have to be simplified as only two drums can be hit at a time using the Leap Motion Controller
 
-What the game looks like now:
+## Different Difficulties
 
-![colour-coded board,drums](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(17).png)
+I created 3 different difficulty levels for the player to choose from. 
+
+### Easy Difficulty
+
+![easymode](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/easymode.png)
+
+In this difficulty, only 3 drums are active and only 3 different types of blocks spawn. The speed is also slow to give the player more time to react. 
+
+### Medium Difficulty
+
+ ![mediummode](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/mediummode.png)
+
+I made 5 drums and block spawns active for this level and increased the speed slightly
+
+### Hard Difficulty
+
+![hardmode](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/hardmode.png)
+
+In this difficulty, all seven drums and block spawns are made active and the speed in which they spawn is also increased.
+
+### Freestyle Mode
+
+![freestylemode](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/freestylemode.png)
+
+For this mode, I got rid of the colour coded drums and block spawns. The player is free to play what they want on the drums
 
