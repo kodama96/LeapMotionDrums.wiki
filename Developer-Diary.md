@@ -140,3 +140,19 @@ In this difficulty, all seven drums and block spawns are made active and the spe
 
 For this mode, I got rid of the colour coded drums and block spawns. The player is free to play what they want on the drums
 
+## Things to implemenent
+
+I'm now coming up on the deadline for the project and have most of the main functionality I want but theres a few more things I'd like to add
+
+* Add some more gestures, e.g. draw a circle to turn on/off volume, swipe finger in a straight line to go to a different scene.
+* Add some particle system effect for when the indicator block get destroyed
+* Ability to check if the drum was hit at the same time the indicator block reached the end of the backboard and implement a score system - I've been trying to figure this out but no success so far
+* Add some music to menus
+* Settings page
+
+
+## Things I tried to implement but couldn't figure out in time/ Stuff for future development
+* Recording functionality to record beats made
+* Replace hand models with drum sticks
+
+
