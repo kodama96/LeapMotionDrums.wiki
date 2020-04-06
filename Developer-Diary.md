@@ -49,6 +49,7 @@ A few things I want to implement next are
 * Change background
 * Implement some sort of menu system
 
+
 ### Materials
 I added some materials to the drums in unity to make them look a bit better and created prefabs of each drum/cymbal
 ![drum4](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(9).png)
@@ -110,7 +111,6 @@ An example of a drum transcript written in this string form is a simple 4/4 rhyt
 
 > Bass  : 1010101010101010
 
-This will have to be simplified as only two drums can be hit at a time using the Leap Motion Controller
 
 ## Different Difficulties
 
@@ -140,6 +140,7 @@ In this difficulty, all seven drums and block spawns are made active and the spe
 
 For this mode, I got rid of the colour coded drums and block spawns. The player is free to play what they want on the drums
 
+
 ## Things to implemenent
 
 I'm now coming up on the deadline for the project and have most of the main functionality I want but theres a few more things I'd like to add
@@ -153,6 +154,5 @@ I'm now coming up on the deadline for the project and have most of the main func
 
 ## Things I tried to implement but couldn't figure out in time/ Stuff for future development
 * Recording functionality to record beats made
-* Replace hand models with drum sticks
 
 
