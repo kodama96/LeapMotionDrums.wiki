@@ -16,7 +16,7 @@ I followed a tutorial to get some very basic in-game movement working with the L
 
 
 
-Tutorial used for getting Leap Motion working with Unity3d: https://www.youtube.com/watch?v=8KeZxfPh8TE
+[Tutorial used for getting Leap Motion working with Unity3d](https://www.youtube.com/watch?v=8KeZxfPh8TE)
 
 
 ## Building the game
@@ -24,9 +24,9 @@ I created three objects in the game and assigned a sound to play upon collision.
 
 ![drum1](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(3).png)
 
-This tutorial was used for playing a sound upon collision: https://www.youtube.com/watch?v=yE0JdtVTnVk
+[This tutorial was used for playing a sound upon collision](https://www.youtube.com/watch?v=yE0JdtVTnVk)
 
-A short video for progress at this stage in the project can be found here: https://github.com/kodama96/LeapMotionDrums/blob/master/video/drum1.mp4
+[A short video for progress at this stage in the project can be found here](https://github.com/kodama96/LeapMotionDrums/blob/master/video/drum1.mp4)
 
 Next, I created a few more game objects and added sound on collision to map out the full drum-kit.
 
@@ -39,7 +39,7 @@ I then followed a tutorial to create a drum-kit using Blender, an open source pr
 Blender: https://www.blender.org/
 
 
-Tutorial for using Blender: https://www.youtube.com/watch?v=2COC-qdjnBE&list=TLPQMjMwMzIwMjDv5M1OXsObcA&index=2
+[Tutorial for using Blender:](https://www.youtube.com/watch?v=2COC-qdjnBE&list=TLPQMjMwMzIwMjDv5M1OXsObcA&index=2)
 
 At this stage, I have a working drum-kit but no other functionality.
 
@@ -54,7 +54,7 @@ A few things I want to implement next are
 I added some materials to the drums in unity to make them look a bit better and created prefabs of each drum/cymbal
 ![drum4](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(9).png)
 
-A video for progress at this stage can be found here: https://github.com/kodama96/LeapMotionDrums/blob/master/video/drum2.mp4
+[A video for progress at this stage can be found here:](https://github.com/kodama96/LeapMotionDrums/blob/master/video/drum2.mp4)
 
 ## Updating Drum kit and making mesh collider
 
@@ -84,6 +84,24 @@ I used the SceneManagement API to load in the next scene when the button is pres
 
 Added in a background image to menu, some header text and changed material on buttons.
 
+## Updated Menu
+I decided to change around how the menu system works. Instead of the user changing scene by pressing a button, I added in two different gestures by using the Extended Finger Detector script from the Leap Motion Orion Core assets pack in which the user can choose from.
+
+I also added gesture based navigation controls into the in-game modes. The user can escape to the main menu by using a gesture and can change to previous/next Drum Hero difficulties using different gestures.
+
+[Video I used to learn Extended Finger Detector script](https://www.youtube.com/watch?v=HDMHyMYNEkA)
+
+![menu](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(40).png)
+
+If the user uses the gesture to go into the Drum Hero game mode, a sub-menu appears that gives the choice of three different difficulty levels. 
+
+Instead of using the same gesture based decision making as the main menu, I used the Finger Direction Detection script from the Leap Motion Orion Core assets pack for the sub-menu. 
+
+The user points their finger towards the difficulty level in which they want to play.
+
+[Video I used to learn Finger Direction Detector script](https://www.youtube.com/watch?v=E3UwBlXPNf0)
+
+![submenu](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(39).png)
 
 ## Background of drums scene
 
