@@ -8,7 +8,19 @@ The design for the main menu is very simple. It has three interactive buttons th
 I'm also trying to implement a gesture where the user circles their finger and the volume is increased or decreased depending on which direction they go. I may not have time for this however as the project in nearing the submission date.
 
 ## Gestures identified as appropriate for this application.
-The gestures that I used for the application are the the actual playing of the drums by the user. The Leap Motion controller tracks the users hands and when they hit each drum, a sound clip is played. This simulates the playing of a real drum kit.
+### Playing the drums
+The gestures that I used for interacting with the drums in the application are the movement  of each hand to simulate hitting the drums. The Leap Motion controller tracks the users hands and when they hit each drum, a sound clip is played. I used a script included in the Leap Motion Controller Core assets pack called Interaction Behaviour that allows the user to interact with mesh colliders in the application. I then wrote a script for the drum kit to play a specific sound upon collision. This simulates the playing of a real drum kit.
+
+### Main Menu
+The main menu detects two gestures that the user can make. When the user makes a certain unique gesture, the freestyle game mode is loaded. When they make another unique gesture, a sub-menu is loaded that prompts the user to choose between three different difficulty levels.
+
+These gestures are recognised by the Extended Finger Detector script from the Leap Motion Orion Core Asset pack. It can be used to detect which fingers the user has extended and which it does not have extended. I customised this to detect a certain gesture for the user to make. 
+
+### Sub-Menu
+For the difficulty sub-menu, I decided to use a different gesture-based system. Instead of the user making a certain gesture, they point their finger to a certain area of the screen. I used the Finger Direction Detector script from the Leap Motion Core assets pack. 
+
+### In-Game Navigation
+I implemented a similar gesture-based navigation system as the main menu for in-game. The user can make a certain unique gesture to exit to main menu and go to the next/previous difficulty level.
 
 
 ## Hardware used in creating the application
