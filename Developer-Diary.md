@@ -45,13 +45,6 @@ Blender: https://www.blender.org/
 
 At this stage, I have a working drum-kit but no other functionality.
 
-A few things I want to implement next are
-* Recording functionality to record beats made
-* Replace hand models with drum sticks
-* Change background
-* Implement some sort of menu system
-
-
 ### Materials
 I added some materials to the drums in unity to make them look a bit better and created prefabs of each drum/cymbal
 ![drum4](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(9).png)
@@ -68,7 +61,6 @@ I also went back into blender and created some custom mesh collider shapes for e
 
 I added some code in my drum script to randomise the pitch of the drums between two variables to make them sound a bit better and less monotonous when their played.
 
-`source.pitch = Random.Range(0.8f, 1.2f);`
 
 I'm now pretty happy with the layout of the drums and I'm going to move onto a menu and some other functionality
 
@@ -79,8 +71,6 @@ I'm now pretty happy with the layout of the drums and I'm going to move onto a m
 I created a new scene and added some object to act as buttons on a menu. This is working but as I only have 1 other scene so far, the other two buttons are not functional yet. There's still a good bit of work to do to make it look better.
 
 I used the SceneManagement API to load in the next scene when the button is pressed. 
-
-` SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);`
 
 ![menu2](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/menu.png)
 
@@ -138,6 +128,8 @@ I created 3 different difficulty levels for the player to choose from.
 
 [I used this video for block spawners](https://www.youtube.com/watch?v=c4By5083_Rw)
 
+[iTween was used for animating block coming down the screen](http://pixelplacement.com/itween/index.php)
+
 ### Easy Difficulty
 
 ![easymode](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/easymode.png)
@@ -161,20 +153,3 @@ In this difficulty, all seven drums and block spawns are made active and the spe
 ![freestylemode](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/freestylemode.png)
 
 For this mode, I got rid of the colour coded drums and block spawns. The player is free to play what they want on the drums
-
-
-## Things to implemenent
-
-I'm now coming up on the deadline for the project and have most of the main functionality I want but theres a few more things I'd like to add
-
-* Add some more gestures, e.g. draw a circle to turn on/off volume, swipe finger in a straight line to go to a different scene.
-* Add some particle system effect for when the indicator block get destroyed
-* Ability to check if the drum was hit at the same time the indicator block reached the end of the backboard and implement a score system - I've been trying to figure this out but no success so far
-* Add some music to menus
-* Settings page
-
-
-## Things I tried to implement but couldn't figure out in time/ Stuff for future development
-* Recording functionality to record beats made
-
-
