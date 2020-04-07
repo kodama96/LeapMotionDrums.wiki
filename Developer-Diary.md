@@ -116,7 +116,7 @@ Changed the texture of the plane and added another plane as a background for the
 [A video for progress of this change can be found here](https://github.com/kodama96/LeapMotionDrums/blob/master/video/drumvideo3.mp4)
 
 ## Drum Hero Scene
-This scene contains the main game format which is inspired by Guitar Hero and Rockband. There are colour-coded blocks which correspond to the colour on the drum skin which are spawned by a string that tells the player which drum to hit and when.
+This scene contains the main game format which is inspired by Guitar Hero and Rockband. There are colour-coded blocks which correspond to the colour on the drum skin which are spawned by a string that tells the player which drum to hit and when. I also added a trail render to each cube spawned to make it look better.
 
 An example of a drum transcript written in this string form is a simple 4/4 rhythm like this:
 
