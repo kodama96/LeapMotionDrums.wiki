@@ -5,9 +5,9 @@ The application is a drum-kit simulator to be used with the Leap Motion Controll
 
 I played around with a couple of different way in which the user can  interact with the drum kit. These include have a pair of drum sticks anchored to the players hands. I decided against this design type for the final product as I felt the sticks weren't responsive enough to play the drums. The other interaction for the drum kit I used, and used for the final submission, was the capsule hands that are included in the Leap Motion Controller Core Assets package. I found these extremely responsive and it also gave the player the ability to hit multiple drums at once by tapping different fingers on different drums.
 
-The design for the main menu is very simple. It has three interactive buttons that the user touches and they load the scene of choice. I researched other UI options that the Leap Motion Controller has available. One of these was the Leap Motion handWAVE package that tracks hand movements and watches for gestures. I was considering implementing a gesture such as the user clapping their hands together to start the game. Unfortunately, this package is deprecated and is not supported on the Leap Motion v4 (Orion) that I was using to develop my application on. I've been trying to develop my own gesture recognition for the clapping motion but so far am unsuccessful.
+For the menu system, I tried two different approaches. The first being simple buttons in which the user interacts with by touching them and then the scene of choice is loaded. I did this as more of a placeholder that I always intended on changing later. As this is a gesture based project, I decided to use a hand gesture system which detects which fingers the user is holding up to control which scene is loaded from the main menu.
 
-I'm also trying to implement a gesture where the user circles their finger and the volume is increased or decreased depending on which direction they go. I may not have time for this however as the project in nearing the submission date.
+The sub-menu uses a different gesture type than the main menu. The user points at the difficulty setting they wish to play.
 
 ## Gestures identified as appropriate for this application.
 ### Playing the drums
