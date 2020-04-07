@@ -30,6 +30,8 @@ I created three objects in the game and assigned a sound to play upon collision.
 
 Next, I created a few more game objects and added sound on collision to map out the full drum-kit.
 
+The Interaction Behaviour script in the Leap Motion Orion Core assets pack allowed the virtual hand to interact with the drums and make a sound upon collision to the mesh collider. 
+
 ![drum2](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(4).png)
 
 I then followed a tutorial to create a drum-kit using Blender, an open source program for creating 3D models. I exported the drum kit models and replaced my previous models with the ones created in Blender
