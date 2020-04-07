@@ -136,6 +136,8 @@ An example of a drum transcript written in this string form is a simple 4/4 rhyt
 
 I created 3 different difficulty levels for the player to choose from. 
 
+[I used this video for block spawners](https://www.youtube.com/watch?v=c4By5083_Rw)
+
 ### Easy Difficulty
 
 ![easymode](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/easymode.png)
