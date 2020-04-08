@@ -64,60 +64,6 @@ I added some code in my drum script to randomise the pitch of the drums between 
 
 I'm now pretty happy with the layout of the drums and I'm going to move onto a menu and some other functionality
 
-## Menu
-
-![menu1](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(11).png)
-
-I created a new scene and added some object to act as buttons on a menu. This is working but as I only have 1 other scene so far, the other two buttons are not functional yet. There's still a good bit of work to do to make it look better.
-
-I used the SceneManagement API to load in the next scene when the button is pressed. 
-
-![menu2](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/menu.png)
-
-Added in a background image to menu, some header text and changed material on buttons.
-
-## Updated Menu
-I decided to change around how the menu system works. Instead of the user changing scene by pressing a button, I added in two different gestures by using the Extended Finger Detector script from the Leap Motion Orion Core assets pack in which the user can choose from.
-
-I also added gesture based navigation controls into the in-game modes. The user can escape to the main menu by using a gesture and can change to previous/next Drum Hero difficulties using different gestures.
-
-[Video I used to learn Extended Finger Detector script](https://www.youtube.com/watch?v=HDMHyMYNEkA)
-
-![menu](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(40).png)
-
-If the user uses the gesture to go into the Drum Hero game mode, a sub-menu appears that gives the choice of three different difficulty levels. 
-
-Instead of using the same gesture based decision making as the main menu, I used the Finger Direction Detection script from the Leap Motion Orion Core assets pack for the sub-menu. 
-
-The user points their finger towards the difficulty level in which they want to play.
-
-[Video I used to learn Finger Direction Detector script](https://www.youtube.com/watch?v=E3UwBlXPNf0)
-
-![submenu](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(39).png)
-
-### Updating in-game scene navigation
-Originally, I had simple buttons that the user taps to exit to the main menu or switch level difficulty from in-game but I then updated this to use similar hand gestures as the main menu for this navigation. 
-
-Now, I changed this again to include voice recognition into the project.
-
-One reason I decided to do this is that sometimes the application detected my hand gestures that I didn't intend to make and it would exit to the main menu or change levels. I also wanted to experiment with other gestures types that I haven't added to the project and I thought this would be a good implementation of it.
-
-The user now simply says "exit" or "menu" and they are returned to the main menu
-
-[I used this video to get an understanding of voice recognition](https://www.youtube.com/watch?v=29vyEOgsW8s)
-
-
-
-## Background of drums scene
-
-![drums_6](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(14).png)
-
-Changed the texture of the plane and added another plane as a background for the drums scene. May change it again later to a proper 3D scene but this will do for now
-
-[Free asset materials used for background](https://assetstore.unity.com/packages/2d/textures-materials/prototype-materials-pack-65136)
-
-[A video for progress of this change can be found here](https://github.com/kodama96/LeapMotionDrums/blob/master/video/drumvideo3.mp4)
-
 ## Drum Hero Scene
 This scene contains the main game format which is inspired by Guitar Hero and Rockband. There are colour-coded blocks which correspond to the colour on the drum skin which are spawned by a string that tells the player which drum to hit and when. I also added a trail render to each cube spawned to make it look better.
 
@@ -166,3 +112,48 @@ In this difficulty, all seven drums and block spawns are made active and the spe
 ![freestylemode](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/freestylemode.png)
 
 For this mode, I got rid of the colour coded drums and block spawns. The player is free to play what they want on the drums
+
+## Menu
+
+![menu1](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(11).png)
+
+I created a new scene and added some object to act as buttons on a menu. This is working but as I only have 1 other scene so far, the other two buttons are not functional yet. There's still a good bit of work to do to make it look better.
+
+I used the SceneManagement API to load in the next scene when the button is pressed. 
+
+![menu2](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/menu.png)
+
+Added in a background image to menu, some header text and changed material on buttons.
+
+## Updated Menu
+I decided to change around how the menu system works. Instead of the user changing scene by pressing a button, I added in two different gestures by using the Extended Finger Detector script from the Leap Motion Orion Core assets pack in which the user can choose from.
+
+I also added gesture based navigation controls into the in-game modes. The user can escape to the main menu by using a gesture and can change to previous/next Drum Hero difficulties using different gestures.
+
+[Video I used to learn Extended Finger Detector script](https://www.youtube.com/watch?v=HDMHyMYNEkA)
+
+![menu](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(40).png)
+
+If the user uses the gesture to go into the Drum Hero game mode, a sub-menu appears that gives the choice of three different difficulty levels. 
+
+Instead of using the same gesture based decision making as the main menu, I used the Finger Direction Detection script from the Leap Motion Orion Core assets pack for the sub-menu. 
+
+The user points their finger towards the difficulty level in which they want to play.
+
+[Video I used to learn Finger Direction Detector script](https://www.youtube.com/watch?v=E3UwBlXPNf0)
+
+![submenu](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(39).png)
+
+### Updating in-game scene navigation
+Originally, I had simple buttons that the user taps to exit to the main menu or switch level difficulty from in-game but I then updated this to use similar hand gestures as the main menu for this navigation. 
+
+Now, I changed this again to include voice recognition into the project.
+
+One reason I decided to do this is that sometimes the application detected my hand gestures that I didn't intend to make and it would exit to the main menu or change levels. I also wanted to experiment with other gestures types that I haven't added to the project and I thought this would be a good implementation of it.
+
+The user now simply says "exit" or "menu" and they are returned to the main menu. They can also say "previous" or "next" to change difficulty level
+
+[I used this video to get an understanding of voice recognition](https://www.youtube.com/watch?v=29vyEOgsW8s)
+
+
+
