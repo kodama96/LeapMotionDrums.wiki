@@ -10,18 +10,18 @@ For the menu system, I tried two different approaches. The first being simple bu
 The sub-menu uses a different gesture type than the main menu. The user points at the difficulty setting they wish to play.
 
 ## Gestures identified as appropriate for this application.
-### Playing the drums
+### Playing the drums - Interaction to game object colliders
 The gestures that I used for interacting with the drums in the application are the movement  of each hand to simulate hitting the drums. The Leap Motion controller tracks the users hands and when they hit each drum, a sound clip is played. I used a script included in the Leap Motion Controller Core assets pack called Interaction Behaviour that allows the user to interact with mesh colliders in the application. I then wrote a script for the drum kit to play a specific sound upon collision. This simulates the playing of a real drum kit.
 
-### Main Menu
+### Main Menu - Detects what fingers are extended
 The main menu detects two gestures that the user can make. When the user makes a certain unique gesture, the freestyle game mode is loaded. When they make another unique gesture, a sub-menu is loaded that prompts the user to choose between three different difficulty levels.
 
 These gestures are recognised by the Extended Finger Detector script from the Leap Motion Orion Core Asset pack. It can be used to detect which fingers the user has extended and which it does not have extended. I customised this to detect a certain gesture for the user to make. 
 
-### Sub-Menu
+### Sub-Menu - Detects the direction the user is pointing
 For the difficulty sub-menu, I decided to use a different gesture-based system. Instead of the user making a certain gesture, they point their finger to a certain area of the screen. I used the Finger Direction Detector script from the Leap Motion Core assets pack. 
 
-### In-Game Navigation
+### In-Game Navigation - Detects voice input from the user
 I tried a couple of gesture types to exit from the in-game to the main menu. These included the user touching a button, the user making a certain hand gesture and voice control.
 
 For the final submission, I went with voice control. This is because It is another gesture type I didn't yet have in the application and wanted to try out. The user simply says "menu" or "exit" to return to the main menu. It's a very simple implementation of this gesture type but I feel that it works effectively.
