@@ -22,8 +22,9 @@ These gestures are recognised by the Extended Finger Detector script from the Le
 For the difficulty sub-menu, I decided to use a different gesture-based system. Instead of the user making a certain gesture, they point their finger to a certain area of the screen. I used the Finger Direction Detector script from the Leap Motion Core assets pack. 
 
 ### In-Game Navigation
-I implemented a similar gesture-based navigation system as the main menu for in-game. The user can make a certain unique gesture to exit to main menu and go to the next/previous difficulty level.
+I tried a couple of gesture types to exit from the in-game to the main menu. These included the user touching a button, the user making a certain hand gesture and voice control.
 
+For the final submission, I went with voice control. This is because It is another gesture type I didn't yet have in the application and wanted to try out. The user simply says "menu" or "exit" to return to the main menu. It's a very simple implementation of this gesture type but I feel that it works effectively.
 
 ## Hardware used in creating the application
 The hardware used for the application was a Leap Motion Controller and a laptop. The Leap Motion Controller is a small USB device that is designed to be plugged into a desktop or laptop. It supports hand and finger motions as inputs but requires no physical touching  of the device. It observes a distance of about a metre using two monochramatic IR cameras and three infrared LEDs. The device can also be mounted onto a virtual reality headset.
