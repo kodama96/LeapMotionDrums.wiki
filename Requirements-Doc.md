@@ -44,15 +44,17 @@ From any of the in-game modes and difficulties, the user can make a certain gest
 ### Navigation system
 
 * Blue arrows: gesture to go into game mode or sub-menu
-* Black arrows: gesture to return to main menu
+* Black arrows: voice recognition gesture to return to main menu
 * Orange arrows: Finger direction is detected for difficulty setting
 
 
-![appstructure](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(42).png)
+![appstructure](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/stuff/Screenshot%20(52).png)
 
 ### Outline of user/Leap Motion Controller/computer interaction
 
-![ulmcc](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(43).png)
+![ulmcc](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/stuff/Screenshot%20(50).png)
+
+![vcpc](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/stuff/Screenshot%20(51).png)
 
 ### Hardware
 * Leap Motion Controller
