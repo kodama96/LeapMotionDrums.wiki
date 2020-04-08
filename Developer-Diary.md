@@ -95,6 +95,19 @@ The user points their finger towards the difficulty level in which they want to 
 
 ![submenu](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(39).png)
 
+### Updating in-game scene navigation
+Originally, I had simple buttons that the user taps to exit to the main menu or switch level difficulty from in-game but I then updated this to use similar hand gestures as the main menu for this navigation. 
+
+Now, I changed this again to include voice recognition into the project.
+
+One reason I decided to do this is that sometimes the application detected my hand gestures that I didn't intend to make and it would exit to the main menu or change levels. I also wanted to experiment with other gestures types that I haven't added to the project and I thought this would be a good implementation of it.
+
+The user now simply says "exit" or "menu" and they are returned to the main menu
+
+[I used this video to get an understanding of voice recognition](https://www.youtube.com/watch?v=29vyEOgsW8s)
+
+
+
 ## Background of drums scene
 
 ![drums_6](https://github.com/kodama96/LeapMotionDrums/blob/master/picture/Screenshot%20(14).png)
