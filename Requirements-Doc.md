@@ -13,10 +13,13 @@ The sub-menu uses a different gesture type than the main menu. The user points a
 ### Playing the drums - Interaction to game object colliders
 The gestures that I used for interacting with the drums in the application are the movement  of each hand to simulate hitting the drums. The Leap Motion controller tracks the users hands and when they hit each drum, a sound clip is played. I used a script included in the Leap Motion Controller Core assets pack called Interaction Behaviour that allows the user to interact with mesh colliders in the application. I then wrote a script for the drum kit to play a specific sound upon collision. This simulates the playing of a real drum kit.
 
+I also added hand gesture recognition similar to the main menu in that if the user makes a fist with their right hand, the bass drum is played. If they make a fist with their left hand, the snare drum is played.
+
 ### Main Menu - Detects what fingers are extended
 The main menu detects two gestures that the user can make. When the user makes a certain unique gesture, the freestyle game mode is loaded. When they make another unique gesture, a sub-menu is loaded that prompts the user to choose between three different difficulty levels.
 
 These gestures are recognised by the Extended Finger Detector script from the Leap Motion Orion Core Asset pack. It can be used to detect which fingers the user has extended and which it does not have extended. I customised this to detect a certain gesture for the user to make. 
+
 
 ### Sub-Menu - Detects the direction the user is pointing
 For the difficulty sub-menu, I decided to use a different gesture-based system. Instead of the user making a certain gesture, they point their finger to a certain area of the screen. I used the Finger Direction Detector script from the Leap Motion Core assets pack. 
@@ -24,7 +27,7 @@ For the difficulty sub-menu, I decided to use a different gesture-based system. 
 ### In-Game Navigation - Detects voice input from the user
 I tried a couple of gesture types to exit from the in-game to the main menu. These included the user touching a button, the user making a certain hand gesture and voice control.
 
-For the final submission, I went with voice control. This is because It is another gesture type I didn't yet have in the application and wanted to try out. The user simply says "menu" or "exit" to return to the main menu. It's a very simple implementation of this gesture type but I feel that it works effectively.
+For the final submission, I went with voice control. This is because It is another gesture type I didn't yet have in the application and wanted to try out. The user simply says "menu" or "exit" to return to the main menu. While in the drum hero game mode, They can say "next" or "previous" to change difficulty levels.
 
 ## Hardware used in creating the application
 The hardware used for the application was a Leap Motion Controller and a laptop. The Leap Motion Controller is a small USB device that is designed to be plugged into a desktop or laptop. It supports hand and finger motions as inputs but requires no physical touching  of the device. It observes a distance of about a metre using two monochramatic IR cameras and three infrared LEDs. The device can also be mounted onto a virtual reality headset.
